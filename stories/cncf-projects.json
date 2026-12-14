@@ -5,7 +5,7 @@
     {
       "id": "runtime--container-runtime--lima",
       "name": "Lima",
-      "homepage_url": "https://github.com/lima-vm/lima",
+      "homepage_url": "https://lima-vm.io/",
       "logo_svg_url": "https://landscape.cncf.io/logos/f5c2adc9a6645771cdbf17782a45fb4a97db3d007de6523c7682b27f7c35ae2d.svg",
       "logo_png": "assets/cncf-logos/runtime--container-runtime--lima.png"
     },
@@ -20,7 +20,7 @@
       "id": "provisioning--security-compliance--confidential-containers",
       "name": "Confidential Containers",
       "homepage_url": "https://confidentialcontainers.org/",
-      "logo_svg_url": "https://landscape.cncf.io/logos/3b94e1452f9b3887866a31042c2f972a5f6f2c884a6336a3d787a35abcbb0c04.svg",
+      "logo_svg_url": "https://landscape.cncf.io/logos/071254e06212b6350d2650393d9eb51bc00fd3324f664eb3b07ec1190a61bf10.svg",
       "logo_png": "assets/cncf-logos/provisioning--security-compliance--confidential-containers.png"
     },
     {
